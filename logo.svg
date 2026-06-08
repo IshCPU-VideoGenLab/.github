@@ -1,0 +1,33 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IshCPU-VideoGenLab">
+  <!-- Background: iron black, rounded -->
+  <rect x="0" y="0" width="200" height="200" rx="28" fill="#1a1a2e"/>
+
+  <!-- CPU pins (top/bottom/left/right) in electric lime -->
+  <g fill="#AAFF00">
+    <!-- top pins -->
+    <rect x="72"  y="34" width="8" height="14" rx="2"/>
+    <rect x="96"  y="34" width="8" height="14" rx="2"/>
+    <rect x="120" y="34" width="8" height="14" rx="2"/>
+    <!-- bottom pins -->
+    <rect x="72"  y="152" width="8" height="14" rx="2"/>
+    <rect x="96"  y="152" width="8" height="14" rx="2"/>
+    <rect x="120" y="152" width="8" height="14" rx="2"/>
+    <!-- left pins -->
+    <rect x="34" y="72"  width="14" height="8" rx="2"/>
+    <rect x="34" y="96"  width="14" height="8" rx="2"/>
+    <rect x="34" y="120" width="14" height="8" rx="2"/>
+    <!-- right pins -->
+    <rect x="152" y="72"  width="14" height="8" rx="2"/>
+    <rect x="152" y="96"  width="14" height="8" rx="2"/>
+    <rect x="152" y="120" width="14" height="8" rx="2"/>
+  </g>
+
+  <!-- CPU die: lime outline, transparent fill -->
+  <rect x="52" y="52" width="96" height="96" rx="14" fill="none" stroke="#AAFF00" stroke-width="5"/>
+
+  <!-- Inner notch corner marker (chip orientation dot) -->
+  <circle cx="68" cy="68" r="4" fill="#AAFF00"/>
+
+  <!-- Play triangle (video) centered in the die -->
+  <path d="M88 78 L88 122 L124 100 Z" fill="#AAFF00"/>
+</svg>
